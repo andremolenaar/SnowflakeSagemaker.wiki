@@ -1,0 +1,1 @@
+Sagemaker on Snowflake workshop
